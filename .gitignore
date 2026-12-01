@@ -1,0 +1,6 @@
+*.hwt
+*.apk
+__pycache__/
+*.pyc
+overrides.json
+.DS_Store
